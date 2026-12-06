@@ -39,6 +39,10 @@ Without a built frontend, `serve` still provides the API and its interactive doc
 - [How it works](doc/how-it-works.md): storage, reference matching and ranking.
 - [CONTRIBUTING.md](CONTRIBUTING.md): setup, checks and conventions.
 
+## AI disclosure
+
+Most of the code, tests and documentation here were written by Claude, Anthropic's AI model, under the maintainer's direction. The maintainer reviews and merges the changes, and commits carry a `Co-Authored-By` trailer. Parsed references and the links built from them can be wrong, so check anything important against the source papers.
+
 ## Contributors
 
 | Name | Username |
