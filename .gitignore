@@ -103,9 +103,16 @@ venv.bak/
 # mypy
 .mypy_cache/
 
-webapp/node_modules/
+web/node_modules/
+web/coverage/
 
 .idea
 
 # config with secrets
 config.yml
+
+# local library (database + stored PDFs)
+data/
+
+# direnv
+.direnv/
