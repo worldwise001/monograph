@@ -15,6 +15,9 @@ references:
 - **Shared references.** Papers A and B cite the same outside work. The more they share, the more
   closely related they are (*bibliographic coupling*).
 
+> [!WARNING]
+> **Experimental, and written almost entirely by an AI (Claude) under human direction.** It has unit tests, but it hasn't had a careful human review, and the paper linking hasn't been tried on a real set of papers that cite each other. Parsed references and the links built from them are guesses, so check anything important against the source papers. Read the code before pointing it at anything you care about, and don't expose it to the internet.
+
 Each paper page lists related papers, ranked by those links. The graph view draws the whole library
 with the outside works that several papers cite. A search page queries
 [CrossRef](https://www.crossref.org/) for published work, from ACM and IEEE by default.
@@ -38,10 +41,6 @@ Without a built frontend, `serve` still provides the API and its interactive doc
 - [API](doc/api.md): the REST endpoints.
 - [How it works](doc/how-it-works.md): storage, reference matching and ranking.
 - [CONTRIBUTING.md](CONTRIBUTING.md): setup, checks and conventions.
-
-## AI disclosure
-
-Most of the code, tests and documentation here were written by Claude, Anthropic's AI model, under the maintainer's direction. The maintainer reviews and merges the changes, and commits carry a `Co-Authored-By` trailer. Parsed references and the links built from them can be wrong, so check anything important against the source papers.
 
 ## Contributors
 
