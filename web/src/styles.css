@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+  --fg: #1d1d1f;
+  --muted: #6e6e73;
+  --bg: #fbfbfa;
+  --line: #d9d9de;
+  --accent: #2f5fd0;
+  --work: #a3a3ad;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #ececf0;
+    --muted: #9a9aa3;
+    --bg: #17171a;
+    --line: #34343b;
+    --accent: #7ea2ff;
+    --work: #5c5c66;
+  }
+}
+
+body { margin: 0; }
+header { display: flex; gap: 2rem; align-items: baseline; padding: 0.8rem 2rem; border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; letter-spacing: 0.02em; }
+nav { display: flex; gap: 1.2rem; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a.active { color: var(--fg); font-weight: 600; }
+main { max-width: 60rem; margin: 0 auto; padding: 1rem 2rem 4rem; }
+a { color: var(--accent); }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.1rem; margin-top: 2rem; }
+.muted { color: var(--muted); font-size: 0.9em; }
+.error { color: #c0392b; }
+.dropzone { display: block; padding: 1.5rem; border: 2px dashed var(--line); border-radius: 8px; text-align: center; cursor: pointer; color: var(--muted); }
+.dropzone.dragging { border-color: var(--accent); color: var(--fg); }
+.messages { font-size: 0.9em; }
+.papers { list-style: none; padding: 0; }
+.papers li { display: flex; flex-direction: column; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.references li { margin-bottom: 0.4rem; font-size: 0.92em; }
+.label { color: var(--muted); }
+.badge { margin-left: 0.5rem; padding: 0 0.4rem; border-radius: 4px; background: var(--accent); color: var(--bg); font-size: 0.8em; text-decoration: none; }
+details { margin: 0.4rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+button.link { border: none; background: none; padding: 0; color: var(--accent); cursor: pointer; font: inherit; text-decoration: underline; }
+.search { display: flex; gap: 0.5rem; }
+.search input { flex: 1; }
+input, select, button { font: inherit; padding: 0.3rem 0.5rem; }
+input[type="number"] { width: 3.5rem; }
+.graph { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.graph .edge { stroke: var(--line); stroke-width: 1.2; }
+.graph .arrow { fill: var(--line); }
+.graph .node circle { stroke: var(--bg); stroke-width: 1.5; }
+.graph .node.paper circle { fill: var(--accent); cursor: pointer; }
+.graph .node.work circle { fill: var(--work); }
+.graph text { fill: var(--fg); font-size: 11px; pointer-events: none; }
