@@ -21,6 +21,7 @@ uv run mypy                     # --strict, src/ and tests/
 uv run pydoclint src/           # docstrings match signatures
 uv run xenon --max-absolute B --max-modules B --max-average A src/monograph
 uv run pytest                   # fails under 90% branch coverage
+uvx semgrep@1.188.0 scan --config p/python --config p/javascript --config p/github-actions --metrics=off --error
 ```
 
 Frontend (in `web/`):
@@ -46,4 +47,8 @@ npm run build
   `httpx.MockTransport`. Frontend tests stub `fetch`.
 - **paperminer** is a git dependency (`[tool.uv.sources]`). Run `uv lock --upgrade-package paperminer` to
   pick up its latest `main`.
+- **Semgrep:** Community Edition (no account) runs in CI on pushes to `main`, pull requests and weekly.
+  Fix findings; if one is a false positive, add a narrowly scoped `nosemgrep: <rule-id>` with a reason.
+- **Workflow actions:** every `uses:` stays pinned to a full commit SHA with a `# vX.Y.Z` comment
+  (resolve it from the real tag with `git ls-remote`); Dependabot's github-actions group updates them.
 - **Commits:** small and scoped by concern (backend, web, CI, docs). Each commit passes the checks.
