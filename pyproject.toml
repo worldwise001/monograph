@@ -51,8 +51,8 @@ paperminer = { git = "https://github.com/worldwise001/paperminer", branch = "mai
 dev = [
     "pytest>=8.4",
     "pytest-cov>=6",
-    "mypy>=1.18",
-    "ruff>=0.13",
+    "mypy>=2.5.0",
+    "ruff>=0.17.8",
     "radon>=6",
     "xenon>=0.9.3",
     "pydoclint>=0.7",
